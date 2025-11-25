@@ -1,0 +1,150 @@
+.carrito-contenedor {
+    max-width: 900px;
+    margin: 120px auto 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.carrito-contenedor h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+.carrito-items {
+    list-style: none;
+    padding: 0;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 0 15px;
+    margin-bottom: 30px;
+}
+
+.carrito-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+    font-size: 20px;
+}
+
+.carrito-item:last-child {
+    border-bottom: none;
+}
+
+.btn-eliminar {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: 500;
+    padding: 2px 5px;
+    transition: color 0.2s, transform 0.2s;
+    color: #888;
+}
+
+.btn-eliminar:hover {
+    transform: scale(1.05);
+    color: #333;
+}
+
+#carrito-resumen {
+    margin-top: 30px;
+    padding: 20px 30px;
+    border: 1px solid #ecebec;
+    background-color: #fff0f5;
+    border-radius: 10px;
+    text-align: right;
+    max-width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#carrito-resumen p {
+    font-size: 24px;
+    font-weight: 500;
+    margin: 0;
+    color: #333;
+}
+
+#carrito-resumen strong {
+    font-size: 36px;
+    color: #333;
+    display: block;
+    margin-top: 5px;
+    padding-left: 20px;
+}
+
+.botones-accion {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px auto;
+    max-width: 650px;
+}
+
+.btn {
+    flex-grow: 1;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+}
+
+.btn-pagar {
+    background: #333;
+    font-size: 18px;
+    padding: 15px 25px;
+}
+
+.btn-vaciar {
+    background: #333;
+}
+
+.btn-volver {
+    background: #333;
+}
+
+@media (max-width: 650px) {
+    .botones-accion {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 10px;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: none;
+        margin: 5px 0;
+    }
+}
+
+.carrito-item-detalles {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: 60%;
+}
+
+.carrito-item-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}

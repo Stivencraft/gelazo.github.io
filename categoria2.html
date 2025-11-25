@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helados Clásicos | GELAZO</title>
+    <link rel="stylesheet" href="css/fondo.css">
+</head>
+<body>
+
+<header class="header-inicio">
+    <a href="index.html">
+    <img class="logo" src="imagenes/logo.sin nada.jpeg" alt="Logo de la tienda">
+</a>
+    <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="#">Acerca de</a>
+        <a href="#">Contacto</a>
+        <a href="carrito.html" class="carrito-link">
+            <img src="imagenes/logo carrito.png" class="icono-carrito" alt="Carrito de compras">
+            <span id="carrito-contador">0</span>
+        </a>
+    </nav>
+    <div class="buscador">
+        <input type="text" placeholder="Buscar productos...">
+        <button>🔍</button>
+    </div>
+</header>
+
+<main>
+    <section class="productos">
+        <h2 style="text-align:center;">Nuestros postres especiales</h2>
+
+        <div class="productos-grid">
+            <div class="producto">
+                <img src="imagenes/ENERGETICO_AMPER1.jpeg" alt="GELATINA AMPER">
+                <h3>GELATINA AMPER</h3>
+                <p>$ 25,00</p>
+                <div class="cantidad">
+                    <button class="menos">-</button>
+                    <span>1</span>
+                    <button class="mas">+</button>
+                </div>
+                <button class="btn btn-agregar">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="imagenes/ENERGETICO_MONSTER.jpeg" alt="GELATINA FURLOKO">
+                <h3>GELATINA MONSTER</h3>
+                <p>$ 30,00</p>
+                <div class="cantidad">
+                    <button class="menos">-</button>
+                    <span>1</span>
+                    <button class="mas">+</button>
+                </div>
+                <button class="btn btn-agregar">Agregar al carrito</button>
+            </div>
+            
+            </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <h2 class="footer-logo">GELAZO</h2>
+    <div class="footer-info">
+        <div>
+            <h3>Ubicación</h3>
+            <p>Calle de ejemplo, 123</p>
+            <p>Nueva York, NY 12345</p>
+        </div>
+        <div>
+            <h3>Contacto</h3>
+            <p>correo@ejemplo.com</p>
+            <p>313 235 6989</p>
+        </div>
+    </div>
+    <p>© 2025 GELAZO - Todos los derechos reservados</p>
+</footer>
+
+<script src="js/funciones.js"></script>
+
+</body>
+</html>
